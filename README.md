@@ -9,3 +9,6 @@
 
 ## Proposta semana-50 (aguardando ok do dono)
 - semana-50: reel-05 (qui 10/12 19h), post-19 (sáb 12/12 19h), post-20 (dom 13/12 19h)
+
+## Proposta semana-51 (aguardando ok do dono)
+- semana-51: reel-06 (qui 17/12 19h), post-21 (sáb 19/12 19h), post-22 (dom 20/12 19h)
